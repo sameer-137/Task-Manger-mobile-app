@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow Mobile — React Native To-Do",
+  "description": "React Native (Expo) TypeScript Mobile To-Do Application with interactive mobile simulator, React Navigation architecture, form validation suite, and complete Expo codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

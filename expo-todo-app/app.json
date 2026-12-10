@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "T-MAN TASK MANAGER",
+    "slug": "t-man-task-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "taskflow",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.taskflow.mobile"
+    },
+    "android": {
+      "package": "com.taskflow.mobile"
+    },
+    "plugins": []
+  }
+}
